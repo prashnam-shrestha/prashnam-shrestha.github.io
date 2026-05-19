@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prashnam Shrestha | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        .hero-profile-container {
+            margin-bottom: 1.5rem;
+            display: inline-block;
+        }
+        .hero-profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #00ffcc; /* Matches a sleek tech-accent glow */
+            box-shadow: 0 0 25px rgba(0, 255, 204, 0.3);
+            background-color: #111;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .hero-profile-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 35px rgba(0, 255, 204, 0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-logo"><span>P</span>S</div>
+            <div class="loader-bar"><div class="loader-progress"></div></div>
+        </div>
+    </div>
+
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <div class="glow-bg-container">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <div class="scroll-progress"></div>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>Prashnam<span class="logo-accent"> /&gt;</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#hero" class="nav-item active">Home</a>
+                <a href="#about" class="nav-item">About</a>
+                <a href="#skills" class="nav-item">Skills</a>
+                <a href="#projects" class="nav-item">Projects</a>
+                <a href="#journey" class="nav-item">Journey</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </nav>
+            <div class="nav-toggle">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-info">
+                    <div class="hero-profile-container">
+                        <img src="profile.jpg" alt="Prashnam Shrestha" class="hero-profile-img">
+                    </div>
+                    <div class="badge">Actively Learning & Building</div>
+                    <h1 class="hero-title">Prashnam Shrestha</h1>
+                    <h2 class="hero-subtitle">BCS Student & <span class="typewriter" data-words='["Aspiring Software Engineer", "DSA Student", "Java Developer", "Problem Solver"]'></span></h2>
+                    <p class="hero-description">
+                        "I enjoy breaking systems apart to understand how they work — then rebuilding them better."
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#projects" class="btn btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                        <a href="https://github.com/prashnam-shrestha" target="_blank" class="btn btn-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="console-box">
+                        <div class="console-header">
+                            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                            <span class="console-title">developer@prashnam:~</span>
+                        </div>
+                        <div class="console-body">
+                            <p class="line"><span class="c-keyword">public class</span> <span class="c-class">Developer</span> {</p>
+                            <p class="line indent"><span class="c-keyword">private String</span> name = <span class="c-string">"Prashnam Shrestha"</span>;</p>
+                            <p class="line indent"><span class="c-keyword">private int</span> age = <span class="c-number">18</span>;</p>
+                            <p class="line indent"><span class="c-keyword">private String</span> location = <span class="c-string">"Kathmandu, Nepal"</span>;</p>
+                            <p class="line indent"><span class="c-keyword">private String</span> currentFocus = <span class="c-string">"DSA & Java OOP"</span>;</p>
+                            <p class="line text-muted"></p>
+                            <p class="line indent"><span class="c-keyword">public void</span> <span class="c-method">execute</span>() {</p>
+                            <p class="line indent-2"><span class="c-system">System</span>.out.println(<span class="c-string">"Building a strong CS foundation."</span>);</p>
+                            <p class="line indent"><span class="c-bracket">}</span></p>
+                            <p class="line"><span class="c-bracket">}</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">01. Overview</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-content">
+                        <p class="about-text">
+                            I am a highly motivated first-year **Bachelor of Computer Science (Hons) student at Taylor’s University**. I am currently in the early stages of my academic timeline, having started my degree in September 2025.
+                        </p>
+                        <p class="about-text">
+                            My coding journey began at **age 15** out of pure curiosity. Since then, my focus has shifted from simple web design toward building a rigorous foundation in core computer science. As a hands-on, self-taught learner, I prioritize understanding fundamental concepts—like memory management, object-oriented programming, and algorithms—over rushing to learn the latest transient frameworks.
+                        </p>
+                        <blockquote class="about-quote">
+                            "True software engineering is built by diving deep into fundamental logic, not by grazing across shortcuts."
+                        </blockquote>
+                    </div>
+                    <div class="about-metrics-grid">
+                        <div class="metric-card glass-card">
+                            <span class="metric-num">03+</span>
+                            <span class="metric-label">Years of Curiosity</span>
+                        </div>
+                        <div class="metric-card glass-card">
+                            <span class="metric-num">1st</span>
+                            <span class="metric-label">Year BCS Student</span>
+                        </div>
+                        <div class="metric-card glass-card">
+                            <span class="metric-num">CS50</span>
+                            <span class="metric-label">Harvard Fundamentals</span>
+                        </div>
+                        <div class="metric-card glass-card">
+                            <span class="metric-num">OOP</span>
+                            <span class="metric-label">Java Core Focus</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">02. Capabilities</span>
+                    <h2 class="section-title">Technical Expertise</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="skills-grid">
+                    <div class="skills-card glass-card">
+                        <div class="skills-card-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Programming Languages</h3>
+                        <ul class="skills-list">
+                            <li><span>Java</span><div class="bar-container"><div class="bar-fill" style="width: 80%"></div></div></li>
+                            <li><span>Python</span><div class="bar-container"><div class="bar-fill" style="width: 75%"></div></div></li>
+                            <li><span>C</span><div class="bar-container"><div class="bar-fill" style="width: 70%"></div></div></li>
+                            <li><span>HTML/CSS/JS</span><div class="bar-container"><div class="bar-fill" style="width: 85%"></div></div></li>
+                        </ul>
+                    </div>
+                    <div class="skills-card glass-card">
+                        <div class="skills-card-icon"><i class="fa-solid fa-brain"></i></div>
+                        <h3>Core Concepts</h3>
+                        <ul class="skills-list">
+                            <li><span>Object-Oriented Programming (OOP)</span><div class="bar-container"><div class="bar-fill" style="width: 80%"></div></div></li>
+                            <li><span>Data Structures & Algorithms</span><div class="bar-container"><div class="bar-fill" style="width: 60%"></div></div></li>
+                            <li><span>Algorithmic Problem Solving</span><div class="bar-container"><div class="bar-fill" style="width: 65%"></div></div></li>
+                            <li><span>Memory Management Fundamentals</span><div class="bar-container"><div class="bar-fill" style="width: 70%"></div></div></li>
+                        </ul>
+                    </div>
+                    <div class="skills-card glass-card">
+                        <div class="skills-card-icon"><i class="fa-solid fa-layer-group"></i></div>
+                        <h3>Tools & Databases</h3>
+                        <ul class="skills-list">
+                            <li><span>Git & GitHub</span><div class="bar-container"><div class="bar-fill" style="width: 80%"></div></div></li>
+                            <li><span>MySQL (Learning)</span><div class="bar-container"><div class="bar-fill" style="width: 55%"></div></div></li>
+                            <li><span>Command Line (CLI)</span><div class="bar-container"><div class="bar-fill" style="width: 75%"></div></div></li>
+                            <li><span>VS Code & IntelliJ IDEs</span><div class="bar-container"><div class="bar-fill" style="width: 85%"></div></div></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">03. Implementations</span>
+                    <h2 class="section-title">Selected Projects</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="projects-grid">
+                    <article class="project-card glass-card">
+                        <div class="project-banner project-1-glow">
+                            <span class="project-meta-tag"><i class="fa-solid fa-terminal"></i> Core Engine</span>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">DarkStepLegend-RPG</h3>
+                            <p class="project-description">
+                                A clean, architectural Java console RPG utilizing design patterns to manage persistent local state engines, multiple scalable difficulty algorithms, real-time procedural combat calculation models, and continuous permadeath mechanics.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Java</span>
+                                <span class="tag">Data Persistence</span>
+                                <span class="tag">OOP Design</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/prashnam-shrestha/DarkStepLegend-RPG" target="_blank" class="project-link-btn"><i class="fa-brands fa-github"></i> Repository</a>
+                                <span class="project-link-placeholder"><i class="fa-solid fa-bolt"></i> CLI Native</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card glass-card">
+                        <div class="project-banner project-2-glow">
+                            <span class="project-meta-tag"><i class="fa-solid fa-wallet"></i> Ledger Engine</span>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Personal Finance Tracker</h3>
+                            <p class="project-description">
+                                An object-oriented modular desktop financial system designed for tracking wallet balances across customized structural expense classifications, performance metric compilation patterns, and safe application state serialization.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Java Core</span>
+                                <span class="tag">Serialization</span>
+                                <span class="tag">Encapsulation</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/prashnam-shrestha/personal-finance-tracker-java" target="_blank" class="project-link-btn"><i class="fa-brands fa-github"></i> Repository</a>
+                                <span class="project-link-placeholder"><i class="fa-solid fa-bolt"></i> CLI Native</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card glass-card">
+                        <div class="project-banner project-3-glow">
+                            <span class="project-meta-tag"><i class="fa-solid fa-book-bookmark"></i> Data Systems</span>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Codex Library Management</h3>
+                            <p class="project-description">
+                                A structural CLI database management engine written entirely under robust Object-Oriented paradigms to orchestrate relational lookups and check-out transactional matrix calculations between structural system users and item indices.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Java CLI</span>
+                                <span class="tag">Data Structures</span>
+                                <span class="tag">File I/O</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/prashnam-shrestha/Codex-Library-Management-System" target="_blank" class="project-link-btn"><i class="fa-brands fa-github"></i> Repository</a>
+                                <span class="project-link-placeholder"><i class="fa-solid fa-bolt"></i> CLI Native</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card glass-card">
+                        <div class="project-banner project-4-glow">
+                            <span class="project-meta-tag"><i class="fa-solid fa-leaf"></i> Shared Frameworks</span>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">GreenCampus Application</h3>
+                            <p class="project-description">
+                                A collaborative console platform engineered in Java for aggregate environmental metric auditing, data categorization, and multi-user sustainable action metrics processing.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Java System</span>
+                                <span class="tag">Team Git workflow</span>
+                                <span class="tag">OOP Integration</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/prashnam-shrestha/GreenCampus_GroupProject" target="_blank" class="project-link-btn"><i class="fa-brands fa-github"></i> Repository</a>
+                                <span class="project-link-placeholder"><i class="fa-solid fa-bolt"></i> CLI Native</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="journey" class="journey-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">04. Progression</span>
+                    <h2 class="section-title">My Coding Journey</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">Age 15</span>
+                            <h3>Spark of Curiosity</h3>
+                            <p>Started my journey with the web. Learned HTML, CSS, and JavaScript, culminating in building my first major visual project: a fully functional Facebook UI clone.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">Pre-University</span>
+                            <h3>Harvard's CS50 & Fundamentals</h3>
+                            <p>Shifted focus from web to core logic. Took the rigorous CS50 course, tackling C and Python to deeply understand memory management, structural loops, and algorithms.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">September 2025</span>
+                            <h3>Taylor's University & Java</h3>
+                            <p>Began my Bachelor of Computer Science (Hons). Transitioned into building structural architectures and logic via Object-Oriented Programming (OOP) in Java.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">Current Era</span>
+                            <h3>DSA & Database Engineering</h3>
+                            <p>Currently tackling the TakeUForward DSA sheet to refine my algorithmic problem-solving, alongside diving into MySQL to understand relational databases.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="goals" class="goals-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">05. Horizon</span>
+                    <h2 class="section-title">Strategic Targets</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="goals-grid">
+                    <div class="goal-card glass-card">
+                        <div class="goal-number">01</div>
+                        <h3>Algorithmic Fluency</h3>
+                        <p>Complete the fundamental Data Structures & Algorithms patterns to naturally map clean solutions to complex problems under peak performance constraints.</p>
+                    </div>
+                    <div class="goal-card glass-card">
+                        <div class="goal-number">02</div>
+                        <h3>Backend Fundamentals</h3>
+                        <p>Advance out of pure command-line programs into learning how backend models handle robust API protocols and structured relational database networks.</p>
+                    </div>
+                    <div class="goal-card glass-card">
+                        <div class="goal-number">03</div>
+                        <h3>Continuous Integration</h3>
+                        <p>Maintain consistent production environments on GitHub to anchor clean codebase compilation structures via transparent version tracking.</p>
+                    </div>
+                </div>
+            </section>
+
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">06. Network</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-meta">
+                        <h3>Let's build something exceptional.</h3>
+                        <p>I am always looking for opportunities to learn, collaborate on projects, and connect with other developers.</p>
+                        <div class="info-links">
+                            <a href="mailto:prashnamstha591@gmail.com" class="info-link-item"><i class="fa-regular fa-envelope"></i> prashnamstha591@gmail.com</a>
+                            <div class="info-link-item"><i class="fa-solid fa-location-dot"></i> Kathmandu, Nepal</div>
+                        </div>
+                        <div class="social-row">
+                            <a href="https://github.com/prashnam-shrestha" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="disabled-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="disabled-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="contact-form-box glass-card">
+                        <form action="https://formspree.io/f/xvzygyjz" method="POST" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Say hello..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fa-regular fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Prashnam Shrestha. Built with curiosity and code.</p>
+            <p class="footer-sub">Taylor's University • First Year BCS (Hons)</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
